@@ -13,6 +13,7 @@ export default function NewsPage({ newsItems }) {
             excerpt={item.excerpt}
             image={item.image}
             link={item.link}
+            badge={item.badge}
           />
         ))}
       </div>
