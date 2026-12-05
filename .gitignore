@@ -41,3 +41,6 @@ next-env.d.ts
 
 # mcps
 .playwright-mcp
+# supabase cli local state
+supabase/.branches
+supabase/.temp

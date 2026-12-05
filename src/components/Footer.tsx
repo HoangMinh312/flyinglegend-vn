@@ -40,7 +40,7 @@ export default function Footer() {
               <div>
                 <p className="text-white">Flying Legend Vietnam</p>
                 <p className="text-white">
-                  TDP Hưởng Lộc, Đạo Đức, Bình Xuyên, Vĩnh Phúc, Việt Nam
+                  Tổ Dân phố Hưởng Lộc, xã Xuân Lãng, tỉnh Phú Thọ, Việt Nam
                 </p>
                 <p className="text-white">Tel: +84 (0) 90 329 8676</p>
                 <p className="text-white">Email: flv@flyinglegend.vn</p>
