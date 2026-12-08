@@ -7,7 +7,7 @@ const endingImage = "/defense-expo-2026/ending.jpg";
 
 export default function KhangDinhNangLucSanXuat() {
   return (
-    <article className="prose prose-lg mx-auto max-w-5xl px-4 py-12">
+    <article className="prose prose-lg mx-auto max-w-5xl px-4 py-12 text-justify">
       {/* Title */}
       <h1 className="text-2xl md:text-[1.6rem]">
         <b>
