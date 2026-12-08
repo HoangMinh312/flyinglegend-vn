@@ -15,6 +15,16 @@ export default function PressPage() {
   // Data for the news items
   const newsItems = [
     {
+      id: -1,
+      title:
+        "FLYING LEGEND VIETNAM KHẲNG ĐỊNH NĂNG LỰC SẢN XUẤT. TỪ “LÀM CHỦ CÔNG NGHỆ” ĐẾN KHÁT VỌNG “CHINH PHỤC BẦU TRỜI”",
+      date: "10 Tháng 12, 2026",
+      excerpt:
+        "Tham gia Triển lãm Quốc phòng Quốc tế Việt Nam 2026 tại Sân bay Gia Lâm, Flying Legend Vietnam trưng bày đội hình 03 máy bay huấn luyện TP-150, khẳng định việc “làm chủ công nghệ” trong hành trình xây dựng năng lực sản xuất máy bay “Make in Vietnam”.",
+      image: "/defense-expo-2026/hero.jpg",
+      link: "/press/khang-dinh-nang-luc-san-xuat",
+    },
+    {
       id: 0,
       title: "KHÁT VỌNG BẦU TRỜI – TỰ HÀO VIỆT NAM",
       date: "28 Tháng 8, 2025",
