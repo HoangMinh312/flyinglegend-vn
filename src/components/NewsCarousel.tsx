@@ -15,6 +15,14 @@ import pic7 from "@/app/press/(assets)/news7.jpg";
 
 const newsData = [
   {
+    id: -1,
+    title:
+      "FLYING LEGEND VIETNAM KHẲNG ĐỊNH NĂNG LỰC SẢN XUẤT. TỪ “LÀM CHỦ CÔNG NGHỆ” ĐẾN KHÁT VỌNG “CHINH PHỤC BẦU TRỜI”",
+    date: "8 Tháng 12, 2026",
+    image: "/defense-expo-2026/hero.jpg",
+    link: "/press/khang-dinh-nang-luc-san-xuat",
+  },
+  {
     id: 0,
     title: "KHÁT VỌNG BẦU TRỜI – TỰ HÀO VIỆT NAM",
     date: "28 Tháng 8, 2025",
