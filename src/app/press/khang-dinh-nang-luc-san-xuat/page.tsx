@@ -9,10 +9,11 @@ export default function KhangDinhNangLucSanXuat() {
   return (
     <article className="prose prose-lg mx-auto max-w-5xl px-4 py-12">
       {/* Title */}
-      <h1 className="text-3xl">
+      <h1 className="text-2xl md:text-[1.6rem]">
         <b>
-          FLYING LEGEND VIETNAM KHẲNG ĐỊNH NĂNG LỰC SẢN XUẤT. TỪ &quot;LÀM CHỦ
-          CÔNG NGHỆ&quot; ĐẾN KHÁT VỌNG &quot;CHINH PHỤC BẦU TRỜI&quot;
+          FLYING LEGEND VIETNAM KHẲNG ĐỊNH NĂNG LỰC SẢN XUẤT.
+          <br className="hidden md:block" /> TỪ &quot;LÀM CHỦ CÔNG NGHỆ&quot;
+          ĐẾN KHÁT VỌNG &quot;CHINH PHỤC BẦU TRỜI&quot;
         </b>
       </h1>
       {/* Published Date */}
@@ -26,8 +27,7 @@ export default function KhangDinhNangLucSanXuat() {
         />
         <p className="text-right text-sm text-gray-500">
           Khu trưng bày của Flying Legend Vietnam tại Triển lãm Quốc phòng
-          Quốc tế Việt Nam 2026, Sân bay Gia Lâm - Tác giả ảnh: Nguyễn Hoàng
-          Hải
+          Quốc tế Việt Nam 2026, Sân bay Gia Lâm
         </p>
       </div>
       <p>
@@ -50,8 +50,8 @@ export default function KhangDinhNangLucSanXuat() {
       <p>
         Sau hai năm kể từ lần đầu tiên giới thiệu dòng máy bay sản xuất trong
         nước tại Triển lãm Quốc phòng năm 2024, Flying Legend Vietnam đã hoàn
-        thiện đồng bộ quy trình công nghệ và chính thức khẳng định{" "}
-        <b>năng lực sản xuất hàng loạt dòng máy bay TP-150</b>. Hiện tại, nhà
+        thiện đồng bộ quy trình công nghệ và chính thức khẳng định năng lực sản 
+        xuất hàng loạt dòng máy bay TP-150. Hiện tại, nhà
         máy của chúng tôi có thể đạt công suất khoảng 12 máy bay hoàn chỉnh mỗi
         năm, cùng hàng ngàn các linh kiện, vật tư thay thế cho đội máy bay hơn
         100 chiếc (cả phiên bản dân sự và quân sự), hiện đang khai thác tại
@@ -74,16 +74,12 @@ export default function KhangDinhNangLucSanXuat() {
       </h2>
       <p>
         Đến với Triển lãm năm nay, Flying Legend Vietnam trưng bày trực tiếp 03
-        chiếc TP-150 được trang bị đầy đủ, bao gồm cả{" "}
-        <b>
-          hệ thống dù phóng cứu hộ khẩn cấp toàn máy bay (Ballistic Rescue
-          System)
-        </b>
-        . Các đoàn chuyên gia quân sự, hàng không và khách tham quan có thể
-        trải nghiệm quan sát cận cảnh từng cấu phần của tàu bay: từ kết cấu
-        thân vỏ, động cơ, cánh quạt, hệ thống càng thu thả, hệ thống điện tử
-        hàng không (avionics) cho đến buồng chứa dù và cơ cấu kích hoạt dù khẩn
-        cấp.
+        chiếc TP-150 được trang bị đầy đủ, bao gồm cả{" "} hệ thống dù phóng 
+        cứu hộ khẩn cấp toàn máy bay (Ballistic Rescue System). Các đoàn chuyên 
+        gia quân sự, hàng không và khách tham quan có thể trải nghiệm quan sát 
+        cận cảnh từng cấu phần của tàu bay: từ kết cấu thân vỏ, động cơ, cánh quạt, 
+        hệ thống càng thu thả, hệ thống điện tử hàng không (avionics) cho đến buồng 
+        chứa dù và cơ cấu kích hoạt dù khẩn cấp.
       </p>
       <br />
       <p>
@@ -103,7 +99,6 @@ export default function KhangDinhNangLucSanXuat() {
         />
         <p className="text-right text-sm text-gray-500">
           Máy bay huấn luyện TP-150 được trưng bày cận cảnh cho khách tham quan
-          - Tác giả ảnh: Nguyễn Hoàng Hải
         </p>
       </div>
       <p>
@@ -141,12 +136,11 @@ export default function KhangDinhNangLucSanXuat() {
       <br />
       <p>
         Từ thực tế đó, Flying Legend Vietnam mong muốn và kiến nghị các cơ quan
-        chức năng nghiên cứu áp dụng{" "}
-        <b>cơ chế thử nghiệm có kiểm soát (Sandbox)</b> cho hoạt động nghiên
-        cứu, thử nghiệm và bay thử máy bay do doanh nghiệp trong nước chế tạo.
-        Cơ chế này vừa bảo đảm tuyệt đối các quy chuẩn an toàn hàng không, vừa
-        tạo hành lang pháp lý để doanh nghiệp kiểm chứng, hoàn thiện sản phẩm
-        ngay trên bầu trời Việt Nam.
+        chức năng nghiên cứu áp dụngcơ chế thử nghiệm có kiểm soát (Sandbox) 
+        cho hoạt động nghiên cứu, thử nghiệm và bay thử máy bay do doanh nghiệp
+        trong nước chế tạo. Cơ chế này vừa bảo đảm tuyệt đối các quy chuẩn an 
+        toàn hàng không, vừa tạo hành lang pháp lý để doanh nghiệp kiểm chứng, 
+        hoàn thiện sản phẩm ngay trên bầu trời Việt Nam.
       </p>
       <br />
       <p>
@@ -171,8 +165,7 @@ export default function KhangDinhNangLucSanXuat() {
           className="rounded-xl"
         />
         <p className="text-right text-sm text-gray-500">
-          TP-150 trên khung giá đỡ trưng bày mang quốc kỳ Việt Nam - Tác giả
-          ảnh: Nguyễn Hoàng Hải
+          TP-150 trên khung giá đỡ trưng bày mang quốc kỳ Việt Nam
         </p>
       </div>
       <h2 className="text-xl">
@@ -225,12 +218,9 @@ export default function KhangDinhNangLucSanXuat() {
       <p>
         Với khát vọng đó, chúng tôi kỳ vọng tại Triển lãm Quốc phòng năm 2028,
         công chúng sẽ không chỉ được chiêm ngưỡng những chiếc TP-150 trưng bày
-        tĩnh trên mặt đất, mà sẽ được chứng kiến{" "}
-        <b>
-          một phi đội TP-150 sải cánh biểu diễn trên bầu trời, do chính các phi
-          công Việt Nam điều khiển
-        </b>
-        . Đối tác Italy cũng đã bày tỏ sự sẵn sàng đồng hành, hỗ trợ đào tạo
+        tĩnh trên mặt đất, mà sẽ được chứng kiến một phi đội TP-150 sải cánh 
+        biểu diễn trên bầu trời, do chính các phicông Việt Nam điều khiển. 
+        Đối tác Italy cũng đã bày tỏ sự sẵn sàng đồng hành, hỗ trợ đào tạo
         thế hệ phi công Việt Nam làm chủ kỹ thuật bay đội hình trên dòng máy
         bay này.
       </p>
@@ -240,11 +230,10 @@ export default function KhangDinhNangLucSanXuat() {
         cạnh nỗ lực tự thân của doanh nghiệp, sự chung tay của các cơ quan quản
         lý, viện nghiên cứu, ngành công nghiệp quốc phòng và các đối tác quốc
         tế là vô cùng cần thiết. Từ một dây chuyền sản xuất hôm nay, Flying
-        Legend Vietnam hướng tới mục tiêu dài hạn:{" "}
-        <b>
-          góp phần kiến tạo một hệ sinh thái công nghiệp hàng không nơi người
-          Việt thực sự làm chủ công nghệ và chinh phục bầu trời.
-        </b>
+        Legend Vietnam hướng tới mục tiêu dài hạn: góp phần kiến tạo một hệ 
+        sinh thái công nghiệp hàng không nơi người Việt thực sự {" "}
+        <b>làm chủ công nghệ</b> {" "}và{" "}
+        <b>chinh phục bầu trời</b> Việt Nam.
       </p>
       {/* Ending image */}
       <div className="my-4">
@@ -255,7 +244,7 @@ export default function KhangDinhNangLucSanXuat() {
         />
         <p className="text-right text-sm text-gray-500">
           Đội hình 03 chiếc TP-150 tại Triển lãm Quốc phòng Quốc tế Việt Nam
-          2026 - Tác giả ảnh: Nguyễn Hoàng Hải
+          2026
         </p>
       </div>
     </article>
